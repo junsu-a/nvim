@@ -1,11 +1,13 @@
-# nvim setup 2025
+# nvim setup
 
 ## Requirements
 - fzf
 - ripgrep
 - fd
 - lazygit
+- tree-sitter-cli
 
+```sh
+brew install fzf ripgrep fd lazygit tree-sitter-cli
 ```
-brew install fzf ripgrep fd lazygit
-```
+
